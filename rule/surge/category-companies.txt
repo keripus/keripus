@@ -286,6 +286,7 @@
 .alibabacloud.com.my
 .alibabacloud.com.sg
 .alibabacloud.com.tw
+.alibabacloudsso.com
 .alicloud.com
 .alienware.ae
 .alienware.at
@@ -548,6 +549,7 @@
 .apple-store.net
 .apple-store.wang
 .apple-studies.com
+.apple-support.akadns.net
 .apple-usa.net
 .apple-watch.com.ru
 .apple.ae
@@ -571,6 +573,7 @@
 .apple.co.uk
 .apple.com
 .apple.com.af
+.apple.com.akadns.net
 .apple.com.au
 .apple.com.bo
 .apple.com.br
@@ -578,6 +581,7 @@
 .apple.com.co
 .apple.com.de
 .apple.com.do
+.apple.com.edgekey.net
 .apple.com.gr
 .apple.com.gy
 .apple.com.jm
@@ -1877,6 +1881,7 @@
 .cdkworkshop.com
 .cdmatech.com
 .cdn-apple.com
+.cdn-apple.com.akadns.net
 .cdn-vk.net
 .cdn-vk.ru
 .cdninstagram.com
@@ -3993,7 +3998,9 @@
 .icloud-sandbox.com
 .icloud.ch
 .icloud.com
+.icloud.com.akadns.net
 .icloud.com.cn
+.icloud.com.edgekey.net
 .icloud.de
 .icloud.ee
 .icloud.fi
@@ -4820,6 +4827,7 @@
 .lovemarca.com
 .lovina.app
 .lrfdsoftware.com
+.ls-apple.com.akadns.net
 .luckysrv.de
 .lunchwithpype.com
 .lvcampaign.com
@@ -5731,6 +5739,7 @@
 .oracleimg.com
 .oracleinfinity.io
 .orbitera.com
+.origin-apple.com.akadns.net
 .orithegame.com
 .orthopaedic-cadcam.com
 .orthotics-cadcam.com
@@ -5922,6 +5931,7 @@
 .publicsuffix.org
 .publishproxy.com
 .pullstring.net
+.push-apple.com.akadns.net
 .pushgrow.io
 .pv-cdn.net
 .pwabuilder.com
@@ -7801,7 +7811,6 @@ app-site-association.cdn-apple.com
 appldnld.apple.com
 appldnld.g.aaplimg.com
 apple-tv-plus-press.apple.com
-apple.com.akadns.net
 appleid.cdn-apple.com
 appleworldwidedeveloper.hb-api.omtrdc.net
 appleworldwidedeveloper.sc.omtrdc.net
@@ -7898,7 +7907,6 @@ cn.windowssearch.com
 collaborate.download.prss.microsoft.com
 collaborateppe.download.prss.microsoft.com
 communities.apple.com
-configuration-lb.ls-apple.com.akadns.net
 configuration.apple.com
 configuration.apple.com.akadns.net
 configuration.ls.apple.com
@@ -8300,7 +8308,6 @@ psg-int-centralus.cloudapp.net
 psg-int-eastus.cloudapp.net
 publicassets.cdn-apple.com
 publicca.googleapis.com
-push-apple.com.akadns.net
 qiao-cn.com
 qpx.googleflights.net
 qualcomm.sc.omtrdc.net
@@ -8653,7 +8660,6 @@ wwis-dubc1-vip96.adobe.com
 wwis-dubc1-vip97.adobe.com
 wwis-dubc1-vip98.adobe.com
 wwis-dubc1-vip99.adobe.com
-www-cdn.icloud.com.akadns.net
 www-google-analytics.l.google.com
 www-googletagmanager.l.google.com
 www.apple.com
