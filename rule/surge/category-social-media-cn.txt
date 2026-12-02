@@ -22,6 +22,7 @@
 .jiayuan.com
 .jike.city
 .jikecdn.com
+.jyimg.com
 .laiyagushi.com
 .maimai.cn
 .meipian.cn
@@ -34,6 +35,7 @@
 .qlchat.com
 .ruguoapp.com
 .shihuo.cn
+.shihuocdn.cn
 .soulapp.cn
 .tancdn.com
 .tantanapp.com
@@ -43,6 +45,7 @@
 .uboxs.com
 .uneed.com
 .uneedx.com
+.vipbaihe.com
 .vzuu.com
 .xiaochuankeji.cn
 .zastatic.com

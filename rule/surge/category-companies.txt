@@ -244,9 +244,11 @@
 .aggresmart.com
 .ai-robotics.gmo
 .ai-web3.gmo
+.ai.meta.com
 .ai.studio
 .aicode.googleapis.com
 .aida.googleapis.com
+.aidemos.meta.com
 .air-watch.com
 .airgonetworks.com
 .airgunstudio.com
@@ -6846,6 +6848,7 @@
 .vfabric.net
 .vfsforgit.com
 .vfsforgit.org
+.vibes.ai
 .videobreakdown.com
 .videochampion.com
 .videoindexer.ai
@@ -7473,6 +7476,7 @@
 .yb-payment.ru
 .yccdn.ru
 .yclients.com
+.yclients.ru
 .ydb.tech
 .yho.com
 .yimg.com

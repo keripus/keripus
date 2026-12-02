@@ -1,3 +1,4 @@
+.123u.com
 .17173.com
 .17173cdn.com
 .1y.com
@@ -44,6 +45,7 @@
 .71acg.com
 .71acg.net
 .7k7k.com
+.7road.com
 .9game.cn
 .9xgame.com
 .abdf002.com
@@ -87,19 +89,24 @@
 .hero.com
 .heroesports.com
 .herogame.com
+.huanle.com
 .i3839.com
 .ihykb.com
 .img4399.com
 .jiaoyimao.cn
 .jiaoyimao.com
 .juequling.com
+.juwan.com
+.ku25.com
 .langrenclub.com
 .laohu.com
 .ledu.com
 .leyuansu.com
+.lezi.com
 .lingxigames.com
 .log-upload.mihoyo.com
 .longtugame.com
+.lovengame.com
 .mail4399.com
 .maimai.wahlap.com
 .maindown4399.com
@@ -126,6 +133,8 @@
 .playcool.com
 .qq163.com
 .qq163.net
+.ruyi.cn
+.sanguosha.cn
 .sanguosha.com
 .sdo.com
 .seasungames.cn
@@ -151,6 +160,7 @@
 .vrzwk.net
 .vrzwk.top
 .wahlap.net
+.wan.com
 .wanmei.com
 .wanwan4399.com
 .we4399.com
@@ -170,6 +180,7 @@
 .ygduoyi.com
 .yingxiong.com
 .yjwujian.cn
+.yokagames.com
 .yokaverse.com
 .youba.com
 .yuanshen.com
@@ -179,6 +190,8 @@
 .yysls.cn
 .zhuoyou.com
 .zjshulong.com
+.zt-g.com
+.ztgame.com
 .zx.com
 end-api.shallow.ink
 end.shallow.ink
