@@ -384,6 +384,7 @@
 .95598pay.com
 .95ykf.com
 .962.net
+.96225.com
 .9718.com
 .97ting.com
 .99166.com
@@ -1404,6 +1405,8 @@
 .cy.com
 .cyagen.com
 .cybtc.com
+.cyctapp.cn
+.cyctapp.com
 .cydiabc.top
 .cyol.com
 .cyol.net
@@ -1582,6 +1585,7 @@
 .dongchediapp.com
 .dongdianqiu.com
 .dongguantoday.com
+.dongguantong.com.cn
 .dongjiao.cc
 .dongjiaoapp.com
 .dongqiudi.com
@@ -1891,6 +1895,7 @@
 .flyme.com
 .flymeauto.com
 .fm365.com
+.fmetro.net
 .fn-mart.com
 .fnjiasu.com
 .fnnas.com
@@ -2001,6 +2006,7 @@
 .fxxz.com
 .fzaqjy.com
 .fzfinancing.com
+.fzmtr.com
 .fzwqq.com
 .g3.letv.com
 .gaishitongshu.com
@@ -2207,6 +2213,8 @@
 .gztv.com
 .gzurl.cn
 .gzwanju.com
+.gzyct.com
+.gzyctyxgs.cn
 .gzyowin.com
 .h2tcbox.baidu.com
 .h3c.com
@@ -2342,6 +2350,7 @@
 .hlgdata.com
 .hlzqgs.com
 .hm.baidu.com
+.hmhpay.com
 .hmma.baidu.com
 .hn-cbec.com
 .hnacargo.com
@@ -2516,6 +2525,11 @@
 .hytung.cn
 .hzdtv.tv
 .hzman.net
+.hzmetro.cn
+.hzmetro.com
+.hzmetro.com.cn
+.hzmetro.net
+.i-amtr.com
 .i360mall.com
 .i3839.com
 .i4.cn
@@ -3533,6 +3547,8 @@
 .mtime.cn
 .mtime.com
 .mting.info
+.mtr.bj.cn
+.mtrsz.com.cn
 .mtyun.com
 .mucang.cn
 .mucfc.com
@@ -4171,6 +4187,7 @@
 .shanbay.com
 .shang360.com
 .shangc.net
+.shanghaipass.com.cn
 .shanghairc.com
 .shanghongbei.com
 .shangshi360.com
@@ -4416,6 +4433,7 @@
 .szhk.com
 .szjlc.cn
 .szlcsc.com
+.szlhtram.com
 .szmc.net
 .sznews.com
 .szpgm.com
@@ -5083,7 +5101,6 @@
 .xiberia.net
 .xiezuocat.com
 .xiguacity.cn
-.xihuan
 .xilu.com
 .ximalaya.com
 .xinchacha.com
@@ -5125,8 +5142,13 @@
 .xlcx.cn
 .xmcdn.com
 .xmcimg.com
+.xmecard.com
+.xmgdjt.com.cn
+.xmgdjt.net
+.xmgdjt.net.cn
 .xmhouse.com
 .xmoj.tech
+.xn--ces58mzziik1c.com
 .xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 .xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
 .xn--fiq53l90et9fpncc7joo6apn8a.cn
@@ -5184,6 +5206,7 @@
 .yaduo.com
 .yahui.cc
 .yamibo.com
+.yangct.cn
 .yangkeduo.com
 .yangshipin.cn
 .yangtse.com
