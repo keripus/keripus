@@ -2534,6 +2534,7 @@
 .doubleclick-cn.net
 .doubleclick.cn
 .doubleclick.com
+.doubleclick.ne.jp
 .doubleclick.net
 .douwriteright.com
 .download.windowsupdate.com
@@ -3188,6 +3189,7 @@
 .g-ib.us
 .g-technology.com
 .g-tun.com
+.g.ai
 .g.cn
 .g.co
 .g.dev
@@ -6626,6 +6628,7 @@
 .timestamp.apple.com
 .timeweb.cloud
 .timeweb.com
+.timeweb.org
 .timeweb.tech
 .timewebcloud.kz
 .tinkerboxapp.com
@@ -6690,6 +6693,9 @@
 .tvappstore.net
 .tvoyodbo.online
 .tvpromise.com
+.tw1.ru
+.tw1.su
+.twc1.net
 .twcstorage.ru
 .tweakadmin.com
 .tweakfilms.com
@@ -7033,6 +7039,7 @@
 .webpass.net
 .webpkgcache.com
 .webrtc.org
+.webtm.ru
 .webtoons.com
 .webtoonscorp.com
 .webvisor.com
@@ -7503,6 +7510,7 @@
 .yourvserver.net
 .youtu.be
 .youtube
+.youtube-3rd-party.com
 .youtube-nocookie.com
 .youtube-ui.l.google.com
 .youtube.ae

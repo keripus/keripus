@@ -363,7 +363,6 @@
 .8btc.com
 .8m2.net
 .8uri.cn
-.900.la
 .900cha.com
 .91.com
 .917.com
@@ -520,7 +519,6 @@
 .aldwx.com
 .ali213.net
 .alibaba
-.alicloudccp.com
 .aligames.com
 .alipan.com
 .alipay
@@ -3054,7 +3052,6 @@
 .kuaikanmanhua.com
 .kuaishou.cn
 .kuaishou.com
-.kuaishou.httpdns.pro
 .kuaishouapps.com
 .kuaishoupay.com
 .kuaishouzt.com

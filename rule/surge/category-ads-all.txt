@@ -1,5 +1,4 @@
 .1rx.io
-.51.la
 .51y5.net
 .7box.vip
 .a.adtng.com
@@ -57,7 +56,6 @@
 .contextual.media.net
 .cpmstar.com
 .cretgate.com
-.data.flurry.com
 .datayi.cn
 .decide.mixpanel.com
 .emogi.com

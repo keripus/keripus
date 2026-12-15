@@ -36,7 +36,6 @@
 .cnaa123.com
 .contentabc.com
 .cretgate.com
-.data.flurry.com
 .decide.mixpanel.com
 .emogi.com
 .ero-advertising.com
@@ -44,6 +43,7 @@
 .evt.mxplay.com
 .exoclick.com
 .exosrv.com
+.flurry.com
 .g1.tagtic.cn
 .go2.global
 .gozendata.com

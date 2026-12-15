@@ -88,6 +88,7 @@
 .alefbank.com
 .alfa.me
 .alfabank.ru
+.alfabank.sale
 .alfabank.st
 .alfadirect.ru
 .algoritmika.org
@@ -458,6 +459,9 @@
 .eapteka.ru
 .ebs.ru
 .edadeal.ru
+.edna.id
+.edna.io
+.edna.ru
 .edu-74.ru
 .edu.ru
 .edu22.info
@@ -891,6 +895,7 @@
 .kursk.ru
 .kurskduma.ru
 .kuzbank.ru
+.kvantora.ai
 .lamoda.ru
 .lanta.ru
 .lenobl.ru
@@ -1634,6 +1639,7 @@
 .t-j.ru
 .t-ofp.ru
 .t-pulse.ru
+.t-static-wv.ru
 .t-static.ru
 .t-stekovka.ru
 .t-tech.dev
@@ -1667,6 +1673,7 @@
 .taxitax.org
 .taxsee.com
 .tb-esim.ru
+.tb.ru
 .tbank-online.com
 .tbank.ru
 .tconf.ru
@@ -1693,6 +1700,7 @@
 .timerbank.ru
 .timeweb.cloud
 .timeweb.com
+.timeweb.org
 .timeweb.tech
 .timewebcloud.kz
 .tinkoff-edu.ru
@@ -1708,6 +1716,7 @@
 .tinsurancefuture.ru
 .tips.tips
 .tischenko.su
+.tiwi.pro
 .tkbbank.ru
 .tmiaf.ru
 .tochka-tech.com
@@ -1717,6 +1726,7 @@
 .tom.ru
 .tomedu.ru
 .tomsk.ru
+.tomyo.app
 .top-fwz1.mail.ru
 .toyota-bank.ru
 .tpension.ru
@@ -1743,6 +1753,9 @@
 .tverreg.ru
 .tvigle.ru
 .tvoyodbo.online
+.tw1.ru
+.tw1.su
+.twc1.net
 .twcstorage.ru
 .tyumen-city.ru
 .tyumen.ru
@@ -1941,6 +1954,7 @@
 .wbtek.ru
 .wbwh.ru
 .wbwh.tech
+.webtm.ru
 .webtypikon.ru
 .webvisor.com
 .webvisor.org
