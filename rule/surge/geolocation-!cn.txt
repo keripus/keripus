@@ -16377,6 +16377,7 @@
 .openai.com
 .openai.com.cdn.cloudflare.net
 .openai.org
+.openaifoundation.org
 .openaimerge.com
 .openamt.com
 .openapiplatform.com
@@ -20422,6 +20423,7 @@
 .t.me
 .t2.ru
 .t66y.com
+.tabbit.ai
 .taboola.com
 .tabooporn.tv
 .tabooporns.com

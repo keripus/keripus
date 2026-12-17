@@ -600,6 +600,7 @@
 .apple.www.letv.com
 .applysquare.com
 .applysquare.net
+.appmiaoda.com
 .appracle.com
 .appsimg.com
 .appvipshop.com
@@ -3495,6 +3496,7 @@
 .mnc015.mcc460.pub.3gppnetwork.org
 .mndqlib.net
 .mnw.cn
+.moark.com
 .mob.com
 .mobads-logs.baidu.com
 .mobads-pre-config.cdn.bcebos.com
@@ -4458,6 +4460,7 @@
 .t3go.cn
 .t8tms.com
 .t9tms.com
+.tabbit.com
 .tacool.com
 .tadu.com
 .tai3.cn
