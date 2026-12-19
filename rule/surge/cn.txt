@@ -1896,6 +1896,8 @@
 .fixdown.com
 .fjctyiptv.cn
 .fjsen.com
+.flashcat.cloud
+.flashduty.com
 .flowus.cn
 .flxdns.cn
 .flxdns.com
