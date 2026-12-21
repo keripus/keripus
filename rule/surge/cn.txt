@@ -2353,6 +2353,7 @@
 .hismarttv.com
 .hitevision-solutions.com
 .hitv.com
+.hivoice.cn
 .hiyd.com
 .hjapi.com
 .hjfile.cn
@@ -3371,6 +3372,7 @@
 .maoyuncloud.com
 .mapbar.com
 .markji.com
+.marvis.qq.com
 .mashangfangxin.com
 .matpool.com
 .matpool.net
@@ -3476,6 +3478,8 @@
 .mijisou.com
 .mikecrm.com
 .mil.cn
+.mimo.mi.com
+.mimo.xiaomi.com
 .minapp.com
 .mindspore.cn
 .mingxuan.store
@@ -4387,6 +4391,7 @@
 .stdaily.com
 .steam302.xyz
 .steampp.net
+.stepfun.com
 .stkfanli.com
 .sto-express.cn
 .sto-express.com
@@ -4777,6 +4782,7 @@
 .unisdigital.com
 .unisemicon.com
 .unisoc.com
+.unisound.com
 .unispc.com
 .uniswdc.com
 .unity.cn
@@ -4927,6 +4933,7 @@
 .wenxiaozhan.com
 .wenxiaozhan.net
 .wenxin-ge.com
+.wenxin.baidu.com
 .west.cn
 .west95582.com
 .weui.io
@@ -5323,7 +5330,6 @@
 .yiwanzhushou.com
 .yixc.com
 .yixi.tv
-.yiyan.baidu.com
 .yiyouliao.com
 .yizhibo.com
 .yjbys.com
@@ -5456,6 +5462,7 @@
 .yunxi.tv
 .yunxiao.com
 .yunzhijia.com
+.yunzhisheng.cn
 .yunzhuxue.com
 .yupao.com
 .yupaowang.com
