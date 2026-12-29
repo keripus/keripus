@@ -18325,6 +18325,7 @@
 .registry.gitlab.com
 .registry.google
 .registry.k8s.io
+.regprivate.ru
 .reiporno.com
 .relap.mail.ru
 .relateiq.com
@@ -20130,6 +20131,7 @@
 .steelbrick.com
 .steemit.com
 .steezylist.com
+.stel.com
 .stellasora.global
 .stellasora.jp
 .stepdaughter.love
@@ -20143,6 +20145,7 @@
 .stimorolsex.com
 .stin31.ru
 .stingrayengine.com
+.stitch.google.com
 .stitch.withgoogle.com
 .stlouisbmw.net
 .stmicroelectronics.com.cn
@@ -21665,6 +21668,7 @@
 .v0.dev
 .v2ex.co
 .v2ex.com
+.v2ex.pro
 .v2fly.org
 .v2ph.com
 .v2ray.com
@@ -22874,7 +22878,6 @@
 .wibes.ru
 .widberri.ru
 .widberris.ru
-.wide-youtube.l.google.com
 .widevine.com
 .wieldberris.ru
 .wife-home-videos.com
@@ -24144,7 +24147,6 @@
 .youtube
 .youtube-3rd-party.com
 .youtube-nocookie.com
-.youtube-ui.l.google.com
 .youtube.ae
 .youtube.al
 .youtube.am
@@ -24168,11 +24170,16 @@
 .youtube.co.id
 .youtube.co.il
 .youtube.co.in
+.youtube.co.it
 .youtube.co.jp
 .youtube.co.ke
 .youtube.co.kr
 .youtube.co.ma
+.youtube.co.me
+.youtube.co.ni
+.youtube.co.nl
 .youtube.co.nz
+.youtube.co.rs
 .youtube.co.th
 .youtube.co.tz
 .youtube.co.ug
@@ -24190,6 +24197,7 @@
 .youtube.com.br
 .youtube.com.by
 .youtube.com.co
+.youtube.com.cy
 .youtube.com.do
 .youtube.com.ec
 .youtube.com.ee
@@ -24203,6 +24211,7 @@
 .youtube.com.hr
 .youtube.com.jm
 .youtube.com.jo
+.youtube.com.kh
 .youtube.com.kw
 .youtube.com.lb
 .youtube.com.lv
@@ -24235,17 +24244,19 @@
 .youtube.cz
 .youtube.de
 .youtube.dk
+.youtube.ec
 .youtube.ee
 .youtube.es
 .youtube.fi
 .youtube.fr
 .youtube.ge
-.youtube.googleapis.com
 .youtube.gr
 .youtube.gt
 .youtube.hk
+.youtube.hn
 .youtube.hr
 .youtube.hu
+.youtube.id
 .youtube.ie
 .youtube.in
 .youtube.iq
@@ -24256,6 +24267,7 @@
 .youtube.kr
 .youtube.kz
 .youtube.la
+.youtube.li
 .youtube.lk
 .youtube.lt
 .youtube.lu
@@ -24297,9 +24309,9 @@
 .youtube.ug
 .youtube.uy
 .youtube.vn
+.youtubebrandcast.com
 .youtubecisco.com
 .youtubeeducation.com
-.youtubeembeddedplayer.googleapis.com
 .youtubefanfest.com
 .youtubegaming.com
 .youtubego.co.id
@@ -24308,9 +24320,10 @@
 .youtubego.com.br
 .youtubego.id
 .youtubego.in
-.youtubei.googleapis.com
 .youtubekids.com
 .youtubemobilesupport.com
+.youtubemusic.com
+.youtubetv.com
 .youwuss.com
 .youx.xxx
 .youyu.services
@@ -25170,6 +25183,7 @@ itunes-apple.com.akadns.net
 itunes.apple.com
 itunesconnect.apple.com
 izattime.qcomgeo2.com
+jnn-pa.googleapis.com
 js-cdn.music.apple.com
 km.support.apple.com
 kp-config-smart-tv.akamaized.net
@@ -25318,6 +25332,7 @@ o.pki.goog
 o1158394.ingest.us.sentry.io
 o207216.ingest.sentry.io
 o207216.ingest.us.sentry.io
+o30969.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 o4504926511693824.ingest.sentry.io
@@ -25673,6 +25688,7 @@ steamugcquincy.blob.core.windows.net
 steamusercontent-a.akamaihd.net
 steamuserimages-a.akamaihd.net
 steamvideo-a.akamaihd.net
+stitch.googleapis.com
 stocks-sparkline-lb.apple.com.akadns.net
 stocks-sparkline.apple.com
 store.apple.com
@@ -25846,6 +25862,7 @@ weblive-hamivideo.cdn.hinet.net
 weblivea-hamivideo.cdn.hinet.net
 webvodad-hamivideo.cdn.hinet.net
 whiteline.mail.ru
+wide-youtube.l.google.com
 widgets.stripst.com
 windbg.download.prss.microsoft.com
 wip.adobe.com
@@ -25977,6 +25994,10 @@ xtls.github.io
 xtratime.qcomgeo2.com
 xz.pphimalayanrt.com
 yangzhi.app
+youtube-ui.l.google.com
+youtube.googleapis.com
+youtubeembeddedplayer.googleapis.com
+youtubei.googleapis.com
 yt3.googleusercontent.com
 zeenews-fonts.s3.amazonaws.com
 zftksc.cdn-settings.appsflyersdk.com
