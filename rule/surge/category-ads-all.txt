@@ -38,7 +38,6 @@
 .analytics.umetrip.com
 .applovin.com
 .applvn.com
-.appsflyersdk.com
 .atom-data.io
 .atrace.chelaile.net.cn
 .beizi.biz
@@ -56,7 +55,6 @@
 .contextual.media.net
 .cpmstar.com
 .cretgate.com
-.datayi.cn
 .decide.mixpanel.com
 .emogi.com
 .ero-advertising.com
@@ -65,14 +63,8 @@
 .exoclick.com
 .exosrv.com
 .g1.tagtic.cn
-.getsentry.com
-.gio.ren
-.giocdn.com
 .go2.global
 .gozendata.com
-.growin.cn
-.growingio.cn
-.growingio.com
 .gz-data.com
 .gzads.com
 .httpool.com
@@ -125,14 +117,7 @@
 .reyun.com
 .s4yxaqyq95.com
 .sabavision.com
-.segment.com
-.segment.io
-.segmenthub.com
-.segmentify.com
 .sensors.umetrip.com.cn
-.sentry-cdn.com
-.sentry.dev
-.sentry.io
 .shhs-ydd8x2.yjrmss.cn
 .shuzilm.cn
 .sigmob.cn
@@ -140,7 +125,6 @@
 .spotxchange.com
 .ssacdn.com
 .ssp.api.tappx.com
-.static.hotjar.com
 .static.javhd.com
 .static.sensorsdata.cn
 .supersonic.com

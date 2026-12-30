@@ -23,7 +23,6 @@
 .analytics.umetrip.com
 .applovin.com
 .applvn.com
-.appsflyersdk.com
 .atom-data.io
 .atrace.chelaile.net.cn
 .beizi.biz
@@ -86,7 +85,6 @@
 .shhs-ydd8x2.yjrmss.cn
 .shuzilm.cn
 .ssp.api.tappx.com
-.static.hotjar.com
 .static.javhd.com
 .static.sensorsdata.cn
 .tapsell.ir

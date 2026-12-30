@@ -496,6 +496,7 @@
 .aihuishou.com
 .aiketour.com
 .aiops.com
+.aipage.cn
 .aipage.com
 .aipai.com
 .aiqicha.baidu.com
@@ -531,6 +532,12 @@
 .allday.work
 .allflow.cn
 .allhistory.com
+.allsaints.group
+.allsaints.site
+.allsaints.tv
+.allsaintsapp.cn
+.allsaintsm.com
+.allsaintsmusic.com
 .allwinnertech.com
 .allyes.com
 .alookweb.com
@@ -614,6 +621,11 @@
 .asklib.com
 .asklink.com
 .asktug.com
+.asofme.cn
+.asofme.com
+.asofone.cn
+.asofone.com
+.asofone.xyz
 .assp.sohu.com
 .astral-vector.com
 .atianqi.com
@@ -667,6 +679,7 @@
 .baidupan.com
 .baidupcs.com
 .baidustatic.com
+.baiduyijian.com
 .baiduyuncdn.cn
 .baiduyuncdn.com
 .baiduyuncdn.net
@@ -725,6 +738,7 @@
 .bce-cdn.com
 .bce-cdn.net
 .bcebos.com
+.bcehost.com
 .bcelive.com
 .bczcdn.com
 .bczeducation.cn
@@ -942,6 +956,7 @@
 .cczq.net
 .cd120.com
 .cd120.info
+.cddyjy.com
 .cdkeynogap.com
 .cdn20.com
 .cdn30.org
@@ -988,6 +1003,7 @@
 .cgames.com
 .cgbchina.com.cn
 .cgigc.com.cn
+.cgsan.com
 .cgws.com
 .cgyouxi.com
 .ch.com
@@ -1007,6 +1023,7 @@
 .chaoxing.com
 .chaoxingv.com
 .chashebao.com
+.chat.baidu.com
 .chat.top
 .chatglm.cn
 .chatterfly.cn
@@ -1419,6 +1436,7 @@
 .cydiabc.top
 .cyol.com
 .cyol.net
+.cysuo.com
 .cyts.com
 .cyzone.cn
 .cztv.com
@@ -1606,6 +1624,7 @@
 .doubanio.com
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doucang.cn
@@ -2961,6 +2980,7 @@
 .kcdnvip.com
 .kcttpa.com
 .kd100.com
+.kdgalaxy.com
 .kdocs.cn
 .kdslife.com
 .ke.com
@@ -3487,6 +3507,7 @@
 .mingxuan.store
 .mingyuanyun.com
 .minhangshi.com
+.minimax.cn
 .minimaxi.com
 .mipcache.bdstatic.com
 .mipcdn.com
@@ -3512,6 +3533,7 @@
 .mobsdks.com
 .modaiyun.com
 .modelers.cn
+.modelscope.cn
 .modex.com.cn
 .moedu.com
 .moer.cn
@@ -3932,6 +3954,7 @@
 .qianwen.aliyun.com
 .qianwen.com
 .qianwenai.com
+.qianwenaiapi.com
 .qianxin.com
 .qianxincdn.com
 .qianxuecloud.com
@@ -4281,6 +4304,7 @@
 .si12333.cn
 .sichuanair.com
 .sifou.com
+.siliconflow.cn
 .simei8.com
 .simuwang.com
 .sina
@@ -5324,6 +5348,7 @@
 .yinxiang.com
 .yinyuetai.com
 .yinzhaowang.com
+.yiqiaigc.com
 .yiqifa.com
 .yiqifa.org
 .yisu.com
@@ -5332,6 +5357,7 @@
 .yiwanzhushou.com
 .yixc.com
 .yixi.tv
+.yiyan.baidu.com
 .yiyouliao.com
 .yizhibo.com
 .yjbys.com
@@ -5621,6 +5647,7 @@
 .zjshulong.com
 .zjstv.com
 .zjxhedu.com
+.zjxingyun.xin
 .zjzs.net
 .zlfund.cn
 .zllinks.com
