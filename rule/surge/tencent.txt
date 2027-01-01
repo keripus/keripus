@@ -190,6 +190,7 @@
 .qidian.com
 .qlivecdn.com
 .qlogo.cn
+.qmail.com
 .qpic.cn
 .qq.cn.com
 .qq.com
@@ -215,6 +216,7 @@
 .roco.qq.com
 .rongshuxia.com
 .rtx.com.cn
+.rtxapp.com
 .sccreator.cn
 .sccreators.cn
 .scescdn.cn
@@ -272,9 +274,12 @@
 .tencentads.com
 .tencentcloud.com
 .tencentgames.com
+.tencentmeeting.cn
+.tencentmeeting.com
 .tencentmiying.com
 .tencentmusic.com
 .tencentstart.com
+.tencentsuite.com
 .tengmed.com
 .tenpay.com
 .tenpayglobal.com
@@ -323,6 +328,7 @@
 .wxgateway.com
 .wxlivecdn.com
 .wxmpurl.cn
+.wxworklive.com
 .xiangrikuijianzhan.com
 .xiangrikuisite.com
 .ximalaya.com

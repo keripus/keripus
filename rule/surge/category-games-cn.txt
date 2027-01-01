@@ -90,6 +90,7 @@
 .heroesports.com
 .herogame.com
 .huanle.com
+.hyhudong.com
 .i3839.com
 .ihykb.com
 .img4399.com
@@ -110,6 +111,7 @@
 .mail4399.com
 .maimai.wahlap.com
 .maindown4399.com
+.manjuu.com
 .me4399.com
 .mhystatic.com
 .mhyurl.cn
